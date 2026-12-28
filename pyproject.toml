@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dataclass-traps"
+version = "0.1.0"
+description = "Scan Python for dataclass mistakes: mutable defaults, default_factory passed a value, frozen classes with mutable fields, unconsumed InitVars, ordering and slots traps"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+dataclass-traps = "dataclass_traps.cli:main"
+
+[tool.setuptools]
+packages = ["dataclass_traps"]
